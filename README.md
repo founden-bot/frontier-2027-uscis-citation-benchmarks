@@ -4,12 +4,21 @@ Open-access, reproducible **Q1 2027 citation and h-index peer percentile benchma
 
 Built for EB-1A, EB-1B, O-1A, and EB-2 NIW petitioners, immigration attorneys, and university international scholar offices so initial petitions and RFE responses cite identical, source-verifiable peer cohorts.
 
-## Live Tools & Petition-Ready Evidence Bundles
+## Read one researcher's record (live, from OpenAlex)
 
-- **Free Live Researcher & h-index Checker (ORCID or Name):** [frontierresearch.co/check/researcher](https://frontierresearch.co/check/researcher?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
-- **Complete USCIS Citation Evidence Bundle ($149 one-time, Exhibits A-K):** Career-wide co-author-excluded independent citations, citing countries/institutions/journals with DOIs, live ORCID peer-review and judging proof pack, Kazarian readiness review, citing-paper CSV, and free RFE re-reads -> [frontierresearch.co/eb1a-niw-citations](https://frontierresearch.co/eb1a-niw-citations?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
-- **Immigration Law Firm & University Citation Packs ($199 5-Client Pack / $499 10-Client Complete Bundle Pass):** Instant Stripe PDF tax invoicing and non-expiring credits -> [frontierresearch.co/for-attorneys#buy](https://frontierresearch.co/for-attorneys?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027#buy)
-- **Interactive Q1 2027 Web Brief:** [frontierresearch.co/benchmark-briefs/q1-2027](https://frontierresearch.co/benchmark-briefs/q1-2027?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
+Free, no account. Each takes an ORCID iD or a name:
+
+- **Who cites the record, with self-citations and co-authors' citations set apart:** [citation check](https://frontierresearch.co/check/citations?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
+- **Whether the citations follow an ordinary pattern**, eight figures beside ordinary researchers' records: [citation pattern check](https://frontierresearch.co/check/citation-pattern?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
+- **h-index and FWCI beside researchers with as many papers:** [researcher check](https://frontierresearch.co/check/researcher?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
+
+Paid once, no subscription:
+
+- **Citation evidence report, $49 per record:** the independent citing papers as numbered exhibits with authors, institutions, countries and DOIs, sentences quoted from them, standing in the field, the method, and a CSV. Preview your own report before paying, 14-day refund: [what it contains](https://frontierresearch.co/eb1a-niw-citations?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
+- **Complete bundle, $149 per record:** the report plus peer reviews on the ORCID record and the figures by EB-1A criterion.
+- **Law firms and universities:** 5 reports for $199, 12 for $349, invoiced to the firm: [reports for firms](https://frontierresearch.co/for-attorneys?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027#buy)
+
+The benchmark figures below were read from OpenAlex on 13 December 2026 for petitions filed January to March 2027. "Verify query" opens the OpenAlex query behind a figure, which returns today's count, so it can differ slightly from the number printed here. Web version: [benchmarks, Q1 2027](https://frontierresearch.co/benchmark-briefs/q1-2027?utm_source=github&utm_medium=readme&utm_campaign=benchmarks-2027)
 
 ## Published 2027 Field Benchmark Releases (House-Styled PDFs + Structured CSV/JSON)
 
