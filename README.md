@@ -61,3 +61,12 @@ The data is CC BY 4.0. The counts come from OpenAlex, which is CC0.
 - **Interactive calculator & field tables:** https://frontierresearch.co/citation-benchmarks
 - **Live instant citation & grant/tenure/visa previews:** https://frontierresearch.co/check/citations | https://frontierresearch.co/grant-impact | https://frontierresearch.co/tenure-dossier
 - **Direct CSV/JSON/Markdown & Python lookup:** https://github.com/founden-bot/frontier-2027-uscis-citation-benchmarks/tree/main/data/paper-benchmarks-2027
+
+## Independent-Citation Error-Rate Audit & Verifiable Sample Dossier
+
+- **Zenodo Archival DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25649658 (https://zenodo.org/records/25649658)
+- **Files in this repository (`data/independent-citation-audit-and-sample/`):**
+  - `citation-split-accuracy-2027.csv`: Empirical Crossref/ORCID validation across 40 randomly drawn researchers (9,129 judged citing papers: 13/203 [6.4%] missed co-author ties; 0/143 [0%] false exclusions).
+  - `sample-citation-report.md` & `sample-citation-report.json`: Complete verifiable sample dossier (Katalin Karikó, ORCID 0000-0002-1864-3851, 9,069 independent citing papers of 9,997 named-author papers) with reproducible OpenAlex queries.
+  - `uscis-aao-citation-decisions-2026.csv`: 133 coded 2026 USCIS AAO citation-count decisions (live endpoints at https://frontierresearch.co/data/uscis-aao-citation-decisions-2026.csv and `.json`).
+- **Live free verification & instant firm exhibit previews:** https://frontierresearch.co/for-law-firms | https://frontierresearch.co/eb1a-niw-citations/sample | https://frontierresearch.co/check/citations | https://frontierresearch.co/firms
