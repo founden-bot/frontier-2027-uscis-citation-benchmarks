@@ -1,0 +1,629 @@
+{
+ "name": "Sample citation evidence report: Katalin Karikó",
+ "about": "The first rows of every list in Frontier's citation evidence report, for one public record. Counts are for the whole record.",
+ "page": "https://frontierresearch.co/eb1a-niw-citations/sample",
+ "read_at": "2026-12-24T21:42:51.954Z",
+ "researcher": {
+  "name": "Katalin Karikó",
+  "orcid": "0000-0002-1864-3851",
+  "institution": "BioNTech (Germany)",
+  "openalex": "https://openalex.org/A5030598859"
+ },
+ "record": {
+  "papers": 115,
+  "citations": 28860,
+  "h_index": 56,
+  "mean_fwci": 6.220189285714285,
+  "median_fwci": 1.4677,
+  "papers_in_top_10_percent": 46,
+  "papers_in_top_1_percent": 20,
+  "retracted_papers": 0
+ },
+ "peers": {
+  "compared_with": "69,117 researchers in Molecular Biology with 92 to 144 papers",
+  "h_index": {
+   "value": 56,
+   "percentile": 98.3
+  },
+  "citations": {
+   "value": 28860,
+   "percentile": 99.1
+  }
+ },
+ "citing_papers": {
+  "found": 17811,
+  "read": 10000,
+  "independent": 9069,
+  "by_a_coauthor": 859,
+  "by_the_researcher": 69,
+  "no_authors_listed": 3,
+  "coauthors_checked_against": 600,
+  "countries": 123,
+  "institutions": 6070,
+  "journals": 1797
+ },
+ "papers": [
+  {
+   "title": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA",
+   "year": 2005,
+   "venue": "Immunity",
+   "url": "https://doi.org/10.1016/j.immuni.2005.06.008",
+   "openalex_id": "W2025980739",
+   "citations": 3178,
+   "fwci": 12.3139,
+   "percentile": "Top 0.7%",
+   "subfield": "Immunology"
+  },
+  {
+   "title": "mRNA-based therapeutics — developing a new class of drugs",
+   "year": 2014,
+   "venue": "Nature Reviews Drug Discovery",
+   "url": "https://doi.org/10.1038/nrd4278",
+   "openalex_id": "W1963706689",
+   "citations": 2912,
+   "fwci": 5.9353,
+   "percentile": "98th",
+   "subfield": "Molecular Biology"
+  },
+  {
+   "title": "Incorporation of Pseudouridine Into mRNA Yields Superior Nonimmunogenic Vector With Increased Translational Capacity and Biological Stability",
+   "year": 2008,
+   "venue": "Molecular Therapy",
+   "url": "https://doi.org/10.1038/mt.2008.200",
+   "openalex_id": "W2058647478",
+   "citations": 2214,
+   "fwci": 0.9872,
+   "percentile": "69th",
+   "subfield": "Molecular Biology"
+  },
+  {
+   "title": "COVID-19 vaccine BNT162b1 elicits human antibody and TH1 T cell responses",
+   "year": 2020,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/s41586-020-2814-7",
+   "openalex_id": "W3090844627",
+   "citations": 2049,
+   "fwci": 50.2174,
+   "percentile": "Top 0.2%",
+   "subfield": "Infectious Diseases"
+  },
+  {
+   "title": "mRNA Is an Endogenous Ligand for Toll-like Receptor 3",
+   "year": 2004,
+   "venue": "Journal of Biological Chemistry",
+   "url": "https://doi.org/10.1074/jbc.m310175200",
+   "openalex_id": "W1986178107",
+   "citations": 1208,
+   "fwci": 17.8659,
+   "percentile": "Top 0.3%",
+   "subfield": "Immunology"
+  },
+  {
+   "title": "Expression kinetics of nucleoside-modified mRNA delivered in lipid nanoparticles to mice by various routes",
+   "year": 2015,
+   "venue": "Journal of Controlled Release",
+   "url": "https://doi.org/10.1016/j.jconrel.2015.08.007",
+   "openalex_id": "W1420726270",
+   "citations": 1135,
+   "fwci": 6.5881,
+   "percentile": "98th",
+   "subfield": "Molecular Biology"
+  },
+  {
+   "title": "Sequence- and target-independent angiogenesis suppression by siRNA via TLR3",
+   "year": 2008,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/nature06765",
+   "openalex_id": "W2114208662",
+   "citations": 1027,
+   "fwci": 37.7817,
+   "percentile": "Top 0.1%",
+   "subfield": "Molecular Biology"
+  },
+  {
+   "title": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA",
+   "year": 2011,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkr695",
+   "openalex_id": "W2162970812",
+   "citations": 1021,
+   "fwci": 2.8039,
+   "percentile": "92nd",
+   "subfield": "Molecular Biology"
+  }
+ ],
+ "independent_citing_papers": [
+  {
+   "title": "Regulation of microRNA biogenesis",
+   "year": 2014,
+   "venue": "Nature Reviews Molecular Cell Biology",
+   "url": "https://doi.org/10.1038/nrm3838",
+   "openalex_id": "W2006247279",
+   "cited_by": 6411,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W2085350682"
+   ]
+  },
+  {
+   "title": "Lipid nanoparticles for mRNA delivery",
+   "year": 2021,
+   "venue": "Nature Reviews Materials",
+   "url": "https://doi.org/10.1038/s41578-021-00358-0",
+   "openalex_id": "W3188940990",
+   "cited_by": 5100,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W1420726270",
+    "W1963706689",
+    "W2025980739",
+    "W2058647478",
+    "W2162970812",
+    "W2584249987",
+    "W2593990758",
+    "W2626337750",
+    "W2802953285",
+    "W2885263529",
+    "W3120567430"
+   ]
+  },
+  {
+   "title": "Sterile inflammation: sensing and reacting to damage",
+   "year": 2010,
+   "venue": "Nature reviews. Immunology",
+   "url": "https://doi.org/10.1038/nri2873",
+   "openalex_id": "W2042851093",
+   "cited_by": 3613,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W1986178107"
+   ]
+  },
+  {
+   "title": "Non-viral vectors for gene-based therapy",
+   "year": 2014,
+   "venue": "Nature Reviews Genetics",
+   "url": "https://doi.org/10.1038/nrg3763",
+   "openalex_id": "W2039551908",
+   "cited_by": 3542,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W2025980739",
+    "W2054412308",
+    "W2071136305"
+   ]
+  },
+  {
+   "title": "Immunogenic cell death and DAMPs in cancer therapy",
+   "year": 2012,
+   "venue": "Nature reviews. Cancer",
+   "url": "https://doi.org/10.1038/nrc3380",
+   "openalex_id": "W2067632426",
+   "cited_by": 3500,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W1986178107"
+   ]
+  },
+  {
+   "title": "Highly Efficient Reprogramming to Pluripotency and Directed Differentiation of Human Cells with Synthetic Modified mRNA",
+   "year": 2010,
+   "venue": "Cell stem cell",
+   "url": "https://doi.org/10.1016/j.stem.2010.08.012",
+   "openalex_id": "W2098597036",
+   "cited_by": 3072,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W2025980739",
+    "W2058647478",
+    "W2128117338"
+   ]
+  },
+  {
+   "title": "The integrated stress response",
+   "year": 2016,
+   "venue": "EMBO Reports",
+   "url": "https://doi.org/10.15252/embr.201642195",
+   "openalex_id": "W2518959324",
+   "cited_by": 2971,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W2087456604"
+   ]
+  },
+  {
+   "title": "The immunology of stroke: from mechanisms to translation",
+   "year": 2011,
+   "venue": "Nature Medicine",
+   "url": "https://doi.org/10.1038/nm.2399",
+   "openalex_id": "W2118200665",
+   "cited_by": 2958,
+   "relation": "independent",
+   "shared_coauthors": [],
+   "cites": [
+    "W2029984783"
+   ]
+  }
+ ],
+ "set_apart": [
+  {
+   "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+   "year": 2020,
+   "venue": "New England Journal of Medicine",
+   "url": "https://doi.org/10.1056/nejmoa2034577",
+   "openalex_id": "W3111255098",
+   "cited_by": 16202,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "John L. Perez",
+    "Kena A. Swanson",
+    "Warren V. Kalina",
+    "David Cooper",
+    "Özlem Türeci",
+    "Philip R. Dormitzer",
+    "Uğur Şahin",
+    "Kathrin Ute Jansen"
+   ],
+   "cites": [
+    "W1420726270",
+    "W2058647478",
+    "W3164002264"
+   ]
+  },
+  {
+   "title": "mRNA vaccines — a new era in vaccinology",
+   "year": 2018,
+   "venue": "Nature Reviews Drug Discovery",
+   "url": "https://doi.org/10.1038/nrd.2017.243",
+   "openalex_id": "W2782708334",
+   "cited_by": 5621,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "Norbert Pardi",
+    "Michael J. Hogan",
+    "Drew Weissman"
+   ],
+   "cites": [
+    "W81209440",
+    "W1420726270",
+    "W1963706689",
+    "W2025980739",
+    "W2058647478",
+    "W2071136305",
+    "W2156788486",
+    "W2162970812",
+    "W2417233462",
+    "W2584249987",
+    "W2593990758",
+    "W2626337750"
+   ]
+  },
+  {
+   "title": "Species-Specific Recognition of Single-Stranded RNA via Toll-like Receptor 7 and 8",
+   "year": 2004,
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.1093620",
+   "openalex_id": "W1969072247",
+   "cited_by": 4637,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "Shizuo Akira"
+   ],
+   "cites": [
+    "W2128117338"
+   ]
+  },
+  {
+   "title": "Knocking down barriers: advances in siRNA delivery",
+   "year": 2009,
+   "venue": "Nature Reviews Drug Discovery",
+   "url": "https://doi.org/10.1038/nrd2742",
+   "openalex_id": "W1964146045",
+   "cited_by": 3500,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "Kathryn A. Whitehead"
+   ],
+   "cites": [
+    "W2114208662"
+   ]
+  },
+  {
+   "title": "An mRNA Vaccine against SARS-CoV-2 — Preliminary Report",
+   "year": 2020,
+   "venue": "New England Journal of Medicine",
+   "url": "https://doi.org/10.1056/nejmoa2022483",
+   "openalex_id": "W3043722389",
+   "cited_by": 3419,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "Nicole A. Doria‐Rose",
+    "Barney S. Graham"
+   ],
+   "cites": [
+    "W2802953285"
+   ]
+  },
+  {
+   "title": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA",
+   "year": 2005,
+   "venue": "Immunity",
+   "url": "https://doi.org/10.1016/j.immuni.2005.06.008",
+   "openalex_id": "W2025980739",
+   "cited_by": 3178,
+   "relation": "self",
+   "shared_coauthors": [],
+   "cites": [
+    "W1923876136",
+    "W1986178107",
+    "W2021162384",
+    "W2128117338"
+   ]
+  },
+  {
+   "title": "mRNA-based therapeutics — developing a new class of drugs",
+   "year": 2014,
+   "venue": "Nature Reviews Drug Discovery",
+   "url": "https://doi.org/10.1038/nrd4278",
+   "openalex_id": "W1963706689",
+   "cited_by": 2912,
+   "relation": "self",
+   "shared_coauthors": [],
+   "cites": [
+    "W2025980739",
+    "W2054412308",
+    "W2058647478",
+    "W2071136305",
+    "W2128117338",
+    "W2156788486",
+    "W2162970812",
+    "W2328432673"
+   ]
+  },
+  {
+   "title": "Endothelial cells in physiology and in the pathophysiology of vascular disorders.",
+   "year": 1998,
+   "venue": "Blood",
+   "url": "https://openalex.org/W1493971026",
+   "openalex_id": "W1493971026",
+   "cited_by": 2708,
+   "relation": "coauthor",
+   "shared_coauthors": [
+    "Douglas B. Cines",
+    "Elliot S. Barnathan"
+   ],
+   "cites": [
+    "W1497832606",
+    "W2406575963"
+   ]
+  }
+ ],
+ "countries": [
+  {
+   "name": "United States",
+   "papers": 3471
+  },
+  {
+   "name": "China",
+   "papers": 1722
+  },
+  {
+   "name": "Germany",
+   "papers": 863
+  },
+  {
+   "name": "United Kingdom",
+   "papers": 646
+  },
+  {
+   "name": "Japan",
+   "papers": 485
+  },
+  {
+   "name": "Italy",
+   "papers": 395
+  },
+  {
+   "name": "Canada",
+   "papers": 350
+  },
+  {
+   "name": "France",
+   "papers": 339
+  }
+ ],
+ "institutions": [
+  {
+   "name": "Harvard University (United States)",
+   "papers": 243
+  },
+  {
+   "name": "Chinese Academy of Sciences (China)",
+   "papers": 207
+  },
+  {
+   "name": "Centre National de la Recherche Scientifique (France)",
+   "papers": 176
+  },
+  {
+   "name": "Inserm (France)",
+   "papers": 167
+  },
+  {
+   "name": "Massachusetts Institute of Technology (United States)",
+   "papers": 137
+  },
+  {
+   "name": "University of Chinese Academy of Sciences (China)",
+   "papers": 124
+  },
+  {
+   "name": "Johns Hopkins University (United States)",
+   "papers": 120
+  },
+  {
+   "name": "National Institutes of Health (United States)",
+   "papers": 118
+  }
+ ],
+ "journals": [
+  {
+   "name": "Frontiers in Immunology",
+   "papers": 249
+  },
+  {
+   "name": "Vaccines",
+   "papers": 225
+  },
+  {
+   "name": "Journal of Controlled Release",
+   "papers": 156
+  },
+  {
+   "name": "International Journal of Molecular Sciences",
+   "papers": 123
+  },
+  {
+   "name": "Nature Communications",
+   "papers": 120
+  },
+  {
+   "name": "Pharmaceutics",
+   "papers": 107
+  },
+  {
+   "name": "Advanced Drug Delivery Reviews",
+   "papers": 106
+  },
+  {
+   "name": "Molecular Therapy",
+   "papers": 103
+  }
+ ],
+ "sentences": [
+  {
+   "quote": "Kariko and coworkers have demonstrated that the removal of these RNA contaminants result in mRNA that does not induce IFNs and inflammatory cytokines, ultimately leading to10- to 1000-fold increase in protein production in human primary DCs [46].",
+   "written_in": "mRNA vaccine for cancer immunotherapy",
+   "year": 2021,
+   "url": "https://doi.org/10.1186/s12943-021-01335-5",
+   "about": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA"
+  },
+  {
+   "quote": "Remarkably, aside from one much-observed work by Karikó and Weissmann (42), little literature is available on the impact of purification, (e.g. by HPLC) on mRNA performance.",
+   "written_in": "Synthesis of point-modified mRNA",
+   "year": 2022,
+   "url": "https://doi.org/10.1093/nar/gkac719",
+   "about": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA"
+  },
+  {
+   "quote": "The reduction of IFN response after HPLC purification is consistent with literature (Karikó et al.(60)), especially forJ.",
+   "written_in": "Uridine Depletion and Chemical Modification Increase Cas9 mRNA Activity and Reduce Immunogenicity without HPLC Purification",
+   "year": 2018,
+   "url": "https://doi.org/10.1016/j.omtn.2018.06.010",
+   "about": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA"
+  },
+  {
+   "quote": "In 2005, groundbreaking research by Katalin Karikó and Buckstein M demonstrated that introducing pseudouridine into the RNA sequence could reduce its immunogenicity, with immunogenicity decreasing pro-portionally as the pseudouridine content increased [49].",
+   "written_in": "mRNA vaccines: immunogenicity and quality characteristics",
+   "year": 2025,
+   "url": "https://doi.org/10.1186/s12951-025-03800-5",
+   "about": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA"
+  },
+  {
+   "quote": "The field changed in 2005, when Karikó and Weissman 19 revealed that nucleoside modification (substitution of pseudouridine for uridine) pro-foundly impacted mRNA immunogenicity and stability.",
+   "written_in": "Unleashing the potential of mRNA therapeutics for inherited neurological diseases",
+   "year": 2024,
+   "url": "https://doi.org/10.1093/brain/awae135",
+   "about": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA"
+  },
+  {
+   "quote": "Other studies, however, showed that exogenously introduced 21-bp siRNA can also stimulate TLR3, suggesting that a high dose of RNA may compensate for the low-affinity interaction with short dsRNA (Karikó et al., 2004; Kleinman et al., 2008).",
+   "written_in": "Toll-like receptor 3 (TLR3) regulation mechanisms and roles in antiviral innate immune responses",
+   "year": 2021,
+   "url": "https://doi.org/10.1631/jzus.b2000808",
+   "about": "Sequence- and target-independent angiogenesis suppression by siRNA via TLR3"
+  },
+  {
+   "quote": "in this regard, showed that the removal of impurities from synthetic mRNA by high-pressure liquid chromatography (HPLC) can minimize innate immune activation with a consequent significant increase of levels of expression of the reporter gene (Karikó et al., 2011).",
+   "written_in": "Advances in Lipid Nanoparticles for mRNA-Based Cancer Immunotherapy",
+   "year": 2020,
+   "url": "https://doi.org/10.3389/fchem.2020.589959",
+   "about": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA"
+  },
+  {
+   "quote": "The scientists who made these breakthrough findings, Drs. Katalin Karikó and Drew Weissman, were awarded the 2023 Nobel Prize in Physiology or Medicine for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19.",
+   "written_in": "Recent progress in mRNA cancer vaccines",
+   "year": 2024,
+   "url": "https://doi.org/10.1080/21645515.2024.2307187",
+   "about": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA"
+  }
+ ],
+ "us_patents": {
+  "naming_the_papers": 874,
+  "more_exist": true,
+  "as_of": "2026-12-15",
+  "owners": [
+   {
+    "name": "ModernaTX",
+    "patents": 176
+   },
+   {
+    "name": "Factor Bioscience",
+    "patents": 63
+   },
+   {
+    "name": "Translate Bio",
+    "patents": 59
+   },
+   {
+    "name": "Glaxosmithkline Biologicals",
+    "patents": 42
+   },
+   {
+    "name": "Massachusetts Institute of Technology",
+    "patents": 34
+   },
+   {
+    "name": "Moderna Therapeutics",
+    "patents": 34
+   },
+   {
+    "name": "CureVac",
+    "patents": 32
+   },
+   {
+    "name": "Xencor",
+    "patents": 24
+   }
+  ]
+ },
+ "check_it": {
+  "citing_papers": "https://api.openalex.org/works?filter=cites:W2025980739|W1963706689|W2058647478|W3090844627|W1986178107|W1420726270|W2114208662|W2162970812|W2584249987|W3164002264|W3209735640|W2156788486|W2085350682|W2915388137|W3120567430|W2802953285|W1515466910|W2593990758|W4210741764|W2071136305|W3045596302|W2171790482|W2626337750|W2054412308|W2885263529|W2029984783|W3198902724|W81209440|W2417233462|W1964733840|W2128117338|W4323031757|W2884096061|W2070075260|W1923876136|W1267730164|W2011271048|W1497832606|W2167286967|W2096996847|W2912020975|W2924788224|W2328432673|W1495302892|W2125727048|W2406575963|W2000121122|W1802803419|W2413372306|W3167182240|W2123365280|W4297322118|W4210664024|W2067342223|W2923939540|W2406109196|W2076663930|W2051324974|W2021162384|W2055796262|W2061471728|W2009569049|W2039705756|W3203538357|W2799667709|W4387363464|W1969153200|W2029250384|W2029512577|W2115539576|W2101682092|W2006232009|W4226171843|W1541085066|W2002919425|W2087456604|W2066273354|W2093595967|W4220973151|W2012628524|W3194879621|W2221422587|W1907768108|W2092172381|W2054976114|W4380987518|W2040845281|W2089234442|W4362657641|W2022584523|W2070514271|W2037674255|W2414700439|W2078706638|W2052314317|W2411566342|W2335050124|W2062670433|W3199950060|W4200620039&per-page=1&select=id",
+  "one_paper": "https://api.openalex.org/works/W2025980739?select=id,title,cited_by_count,fwci,citation_normalized_percentile",
+  "authors_of_a_citing_paper": "https://api.openalex.org/works/W2006247279?select=id,title,authorships",
+  "method_and_error_rate": "https://frontierresearch.co/methodology/citations",
+  "error_rate": "Tested on 9,129 papers citing 40 researchers drawn at random: of the 203 that share an author with the researcher's own papers by ORCID iD, 13 (6.4%) were wrongly called independent; of 143 set apart as a co-author's or the researcher's own, 0 (0%) were set apart wrongly."
+ },
+ "own_report": {
+  "free_preview": "https://frontierresearch.co/check/citations/preview?q={ORCID iD or OpenAlex author id}",
+  "free_count": "https://frontierresearch.co/check/citations?q={ORCID iD, OpenAlex author id or name}",
+  "sample_by_review_type": {
+   "immigration_petition": "https://frontierresearch.co/eb1a-niw-citations/sample",
+   "grant_review": "https://frontierresearch.co/eb1a-niw-citations/sample?purpose=grant",
+   "tenure_promotion": "https://frontierresearch.co/eb1a-niw-citations/sample?purpose=career",
+   "expert_witness_daubert": "https://frontierresearch.co/eb1a-niw-citations/sample?purpose=litigation",
+   "vc_kol_diligence": "https://frontierresearch.co/eb1a-niw-citations/sample?purpose=diligence"
+  },
+  "paper_benchmarks": "https://frontierresearch.co/citation-benchmarks",
+  "price": "$49",
+  "with_peer_review_exhibits": "$149",
+  "delivery": "PDF, Word and CSV right after payment by card (Stripe); no account needed first"
+ }
+}
