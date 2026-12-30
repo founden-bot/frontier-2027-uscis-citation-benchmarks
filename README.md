@@ -70,3 +70,7 @@ The data is CC BY 4.0. The counts come from OpenAlex, which is CC0.
   - `sample-citation-report.md` & `sample-citation-report.json`: Complete verifiable sample dossier (Katalin Karikó, ORCID 0000-0002-1864-3851, 9,069 independent citing papers of 9,997 named-author papers) with reproducible OpenAlex queries.
   - `uscis-aao-citation-decisions-2026.csv`: 133 coded 2026 USCIS AAO citation-count decisions (live endpoints at https://frontierresearch.co/data/uscis-aao-citation-decisions-2026.csv and `.json`).
 - **Live free verification & instant firm exhibit previews:** https://frontierresearch.co/for-law-firms | https://frontierresearch.co/eb1a-niw-citations/sample | https://frontierresearch.co/check/citations | https://frontierresearch.co/firms
+
+## Partner & counsel discount (`LEGALTECH30`)
+
+Petitioners and immigration practices using these 2027 USCIS citation benchmarks can use code `LEGALTECH30` for **30% off** [Single Citation Evidence Report](https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=LEGALTECH30&client_reference_id=github-uscis-benchmarks) ($49 to $34.30), [Complete USCIS Citation Bundle](https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q?prefilled_promo_code=LEGALTECH30&client_reference_id=github-uscis-benchmarks) ($149 to $104.30), or [10-Client Law Firm Pass](https://buy.stripe.com/00w9AUci1ftjdZH5WK67S0r?prefilled_promo_code=LEGALTECH30&client_reference_id=github-uscis-benchmarks) ($499 to $349.30; report credits valid 12 months).
